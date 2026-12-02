@@ -43,6 +43,8 @@ Purpose
 
 This project demonstrates practical skills in front-end web development, JavaScript functionality, user interaction and basic website design.
 
+Below is a link to the website and was hosted by netify app : https://wondrous-alpaca-ca8b53.netlify.app/
+
 Author
 
 Software Engineering Student
