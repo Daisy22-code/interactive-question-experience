@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Mystery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- WELCOME SCREEN -->
+        <section class="screen active" id="welcome">
+
+            <p class="label">A LITTLE MYSTERY ✨</p>
+
+            <h1>Something a little different...</h1>
+
+            <p>
+                No pressure. No right or wrong answers.
+                Just a few questions and a little curiosity.
+            </p>
+
+            <button onclick="showScreen('discovery')">
+                Let's see what this is about
+            </button>
+
+        </section>
+
+
+        <!-- INTRODUCTION SCREEN -->
+        <section class="screen" id="discovery">
+
+            <p class="label">WELL, WELL, WELL...</p>
+
+            <h1>Look who's curious. 😉</h1>
+
+            <p>
+                Before you discover what's waiting at the end,
+                let's see how interesting your answers are.
+            </p>
+
+            <p>
+                Nine questions. Be honest... or don't.
+                I won't judge. 
+            </p>
+
+            <button onclick="startQuiz()">
+                Start the questions
+            </button>
+
+        </section>
+
+
+        <!-- QUIZ SCREEN -->
+        <section class="screen" id="questions">
+
+            <p class="label">THE LITTLE QUESTION GAME</p>
+
+            <div class="progress-area">
+                <span id="questionNumber">Question 1 of 9</span>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <h1 id="questionText"></h1>
+
+            <div id="answerButtons" class="answer-buttons"></div>
+
+            <p id="quizFeedback"></p>
+
+            <button id="nextButton" onclick="nextQuestion()" hidden>
+                Next question →
+            </button>
+
+        </section>
+
+
+        <!-- TRANSITION SCREEN -->
+        <section class="screen" id="connection">
+
+            <p class="label">JUST ONE MORE THING...</p>
+
+            <h1>Well, that was interesting. 😉</h1>
+
+            <p>
+                Nine questions answered.
+                I hope you enjoyed that little adventure.
+            </p>
+
+            <p>
+                But there's something you haven't discovered yet...
+            </p>
+
+            <button onclick="showScreen('reveal')">
+                Reveal the mystery ✨
+            </button>
+
+        </section>
+
+
+        <!-- FINAL REVEAL SCREEN -->
+        <section class="screen" id="reveal">
+
+            <p class="label">THE BIG REVEAL ❤️</p>
+
+            <h1>Surprise!</h1>
+
+            <div class="photo-container">
+                <img
+                    src="my-picture.jpg"
+                    alt="A little surprise"
+                    class="reveal-photo"
+                >
+            </div>
+
+            <h2>It was me all along. 😉</h2>
+
+            <p>
+                I thought I'd do something a little different
+                instead of just saying hello.
+            </p>
+
+            <p>
+                Hope I managed to make you smile.
+            </p>
+
+            <button onclick="downloadAnswers()">
+                Download your answers ❤️
+            </button>
+
+            <p class="small-note">
+                Your little adventure is complete.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
